@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Easy Drift</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <p>🏁 FREE SHIPPING ON ALL KARTS OVER $1000! 🏁</p>
+    </div>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.jpg" alt="Easy Drift Logo" class="logo-img">
+                <div class="logo-text-group">
+                    <span class="logo-text">EASY</span>
+                    <span class="logo-accent">DRIFT</span>
+                </div>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html" class="active">Shop</a></li>
+                <li><a href="news.html">News & Events</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero shop-hero">
+        <div class="container">
+            <span class="section-tag">SHOP</span>
+            <h1 class="page-title">Our Karts</h1>
+            <p class="page-description">Find your perfect ride from our collection of custom-built electric drift karts</p>
+        </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section class="shop-section">
+        <div class="container">
+            <!-- Filters -->
+            <div class="shop-filters">
+                <div class="filter-group">
+                    <label>Category:</label>
+                    <select id="categoryFilter">
+                        <option value="all">All Karts</option>
+                        <option value="pro">Pro Series</option>
+                        <option value="street">Street Series</option>
+                        <option value="starter">Starter Series</option>
+                        <option value="parts">Parts & Accessories</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Sort by:</label>
+                    <select id="sortFilter">
+                        <option value="featured">Featured</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="newest">Newest</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Price Range:</label>
+                    <select id="priceFilter">
+                        <option value="all">All Prices</option>
+                        <option value="0-500">Under $500</option>
+                        <option value="500-1000">$500 - $1000</option>
+                        <option value="1000-1500">$1000 - $1500</option>
+                        <option value="1500+">$1500+</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="shop-grid">
+                <!-- Product 1 - Inferno -->
+                <article class="shop-product-card" data-category="street" data-price="1299">
+                    <div class="product-badge">BEST SELLER</div>
+                    <div class="shop-product-image">
+                        <div class="shop-placeholder red">
+                            <svg viewBox="0 0 100 60" fill="none">
+                                <rect x="10" y="30" width="80" height="15" rx="3" fill="#e91e8c"/>
+                                <rect x="20" y="22" width="40" height="10" rx="2" fill="#1a3a7c"/>
+                                <circle cx="25" cy="48" r="8" fill="#1a3a7c" stroke="#00c9e8" stroke-width="2"/>
+                                <circle cx="75" cy="48" r="8" fill="#1a3a7c" stroke="#00c9e8" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="product-quick-view">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="shop-product-info">
+                        <span class="product-category">Street Series</span>
+                        <h3 class="product-title">Easy Drift "Inferno" 36V</h3>
+                        <div class="product-specs-list">
+                            <span>🔋 36V 15Ah Battery</span>
+                            <span>⚡ 25 mph Top Speed</span>
+                            <span>🕐 2+ hr Range</span>
+                        </div>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(47 reviews)</span>
+                        </div>
+                        <div class="product-price-row">
+                            <div class="prices">
+                                <span class="current-price">$1,299.00</span>
+                                <span class="original-price">$1,499.00</span>
+                            </div>
+                            <span class="save-badge">Save $200</span>
+                        </div>
+                        <div class="product-options">
+                            <label>Caster Option:</label>
+                            <select class="caster-select">
+                                <option value="stock">Stock Casters</option>
+                                <option value="sealed">Sealed Casters (+$190)</option>
+                            </select>
+                        </div>
+                        <button class="btn btn-primary btn-full add-to-cart" data-product="inferno-36v" data-price="1299">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Product 2 - Thunder -->
+                <article class="shop-product-card" data-category="pro" data-price="1799">
+                    <div class="product-badge sale">HOT</div>
+                    <div class="shop-product-image">
+                        <div class="shop-placeholder blue">
+                            <svg viewBox="0 0 100 60" fill="none">
+                                <rect x="10" y="30" width="80" height="15" rx="3" fill="#00c9e8"/>
+                                <rect x="20" y="22" width="40" height="10" rx="2" fill="#1a3a7c"/>
+                                <circle cx="25" cy="48" r="8" fill="#1a3a7c" stroke="#e91e8c" stroke-width="2"/>
+                                <circle cx="75" cy="48" r="8" fill="#1a3a7c" stroke="#e91e8c" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="product-quick-view">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="shop-product-info">
+                        <span class="product-category">Pro Series</span>
+                        <h3 class="product-title">Easy Drift "Thunder" 48V Pro</h3>
+                        <div class="product-specs-list">
+                            <span>🔋 48V 20Ah Battery</span>
+                            <span>⚡ 30 mph Top Speed</span>
+                            <span>🕐 3+ hr Range</span>
+                        </div>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(32 reviews)</span>
+                        </div>
+                        <div class="product-price-row">
+                            <div class="prices">
+                                <span class="current-price">$1,799.00</span>
+                                <span class="original-price">$2,199.00</span>
+                            </div>
+                            <span class="save-badge">Save $400</span>
+                        </div>
+                        <div class="product-options">
+                            <label>Caster Option:</label>
+                            <select class="caster-select">
+                                <option value="stock">Stock Casters</option>
+                                <option value="sealed">Sealed Casters (+$190)</option>
+                            </select>
+                        </div>
+                        <button class="btn btn-primary btn-full add-to-cart" data-product="thunder-48v" data-price="1799">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Product 3 - Starter -->
+                <article class="shop-product-card" data-category="starter" data-price="799">
+                    <div class="product-badge new">NEW</div>
+                    <div class="shop-product-image">
+                        <div class="shop-placeholder green">
+                            <svg viewBox="0 0 100 60" fill="none">
+                                <rect x="10" y="30" width="80" height="15" rx="3" fill="#00c9e8"/>
+                                <rect x="20" y="22" width="40" height="10" rx="2" fill="#1a3a7c"/>
+                                <circle cx="25" cy="48" r="8" fill="#1a3a7c" stroke="#f0e130" stroke-width="2"/>
+                                <circle cx="75" cy="48" r="8" fill="#1a3a7c" stroke="#f0e130" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="product-quick-view">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="shop-product-info">
+                        <span class="product-category">Starter Series</span>
+                        <h3 class="product-title">Easy Drift "Rookie" 24V</h3>
+                        <div class="product-specs-list">
+                            <span>🔋 24V 10Ah Battery</span>
+                            <span>⚡ 15 mph Top Speed</span>
+                            <span>🕐 1.5 hr Range</span>
+                        </div>
+                        <div class="product-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="rating-count">(28 reviews)</span>
+                        </div>
+                        <div class="product-price-row">
+                            <div class="prices">
+                                <span class="current-price">$799.00</span>
+                            </div>
+                        </div>
+                        <div class="product-options">
+                            <label>Color:</label>
+                            <select class="color-select">
+                                <option value="green">Racing Cyan</option>
+                                <option value="red">Hot Pink</option>
+                                <option value="black">Stealth Black</option>
+                            </select>
+                        </div>
+                        <button class="btn btn-primary btn-full add-to-cart" data-product="rookie-24v" data-price="799">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Product 4 - Shadow -->
+                <article class="shop-product-card" data-category="street" data-price="1399">
+                    <div class="shop-product-image">
+                        <div class="shop-placeholder black">
+                            <svg viewBox="0 0 100 60" fill="none">
+                                <rect x="10" y="30" width="80" height="15" rx="3" fill="#1a3a7c"/>
+                                <rect x="20" y="22" width="40" height="10" rx="2" fill="#333"/>
+                                <circle cx="25" cy="48" r="8" fill="#222" stroke="#e91e8c" stroke-width="2"/>
+                                <circle cx="75" cy="48" r="8" fill="#222" stroke="#e91e8c" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="product-quick-view">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="shop-product-info">
+                        <span class="product-category">Street Series</span>
+                        <h3 class="product-title">Easy Drift "Shadow" 36V</h3>
+                        <div class="product-specs-list">
+                            <span>🔋 36V 15Ah Battery</span>
+                            <span>⚡ 25 mph Top Speed</span>
+                            <span>🕐 2+ hr Range</span>
+                        </div>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(19 reviews)</span>
+                        </div>
+                        <div class="product-price-row">
+                            <div class="prices">
+                                <span class="current-price">$1,399.00</span>
+                            </div>
+                        </div>
+                        <div class="product-options">
+                            <label>Caster Option:</label>
+                            <select class="caster-select">
+                                <option value="stock">Stock Casters</option>
+                                <option value="sealed">Sealed Casters (+$190)</option>
+                            </select>
+                        </div>
+                        <button class="btn btn-primary btn-full add-to-cart" data-product="shadow-36v" data-price="1399">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Product 5 - Lightning Pro -->
+                <article class="shop-product-card" data-category="pro" data-price="2499">
+                    <div class="product-badge">PREMIUM</div>
+                    <div class="shop-product-image">
+                        <div class="shop-placeholder gold">
+                            <svg viewBox="0 0 100 60" fill="none">
+                                <rect x="10" y="30" width="80" height="15" rx="3" fill="#f0e130"/>
+                                <rect x="20" y="22" width="40" height="10" rx="2" fill="#1a3a7c"/>
+                                <circle cx="25" cy="48" r="8" fill="#1a3a7c" stroke="#e91e8c" stroke-width="2"/>
+                                <circle cx="75" cy="48" r="8" fill="#1a3a7c" stroke="#e91e8c" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="product-quick-view">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="shop-product-info">
+                        <span class="product-category">Pro Series</span>
+                        <h3 class="product-title">Easy Drift "Lightning" 60V Pro</h3>
+                        <div class="product-specs-list">
+                            <span>🔋 60V 25Ah Battery</span>
+                            <span>⚡ 35 mph Top Speed</span>
+                            <span>🕐 4+ hr Range</span>
+                        </div>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(15 reviews)</span>
+                        </div>
+                        <div class="product-price-row">
+                            <div class="prices">
+                                <span class="current-price">$2,499.00</span>
+                                <span class="original-price">$2,999.00</span>
+                            </div>
+                            <span class="save-badge">Save $500</span>
+                        </div>
+                        <div class="product-options">
+                            <label>Package:</label>
+                            <select class="package-select">
+                                <option value="standard">Standard</option>
+                                <option value="racing">Racing Package (+$350)</option>
+                            </select>
+                        </div>
+                        <button class="btn btn-primary btn-full add-to-cart" data-product="lightning-60v" data-price="2499">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Product 6 - Junior -->
+                <article class="shop-product-card" data-category="starter" data-price="599">
+                    <div class="shop-product-image">
+                        <div class="shop-placeholder pink">
+                            <svg viewBox="0 0 100 60" fill="none">
+                                <rect x="10" y="30" width="80" height="15" rx="3" fill="#e91e8c"/>
+                                <rect x="20" y="22" width="40" height="10" rx="2" fill="#1a3a7c"/>
+                                <circle cx="25" cy="48" r="8" fill="#1a3a7c" stroke="#f0e130" stroke-width="2"/>
+                                <circle cx="75" cy="48" r="8" fill="#1a3a7c" stroke="#f0e130" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="product-quick-view">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="shop-product-info">
+                        <span class="product-category">Starter Series</span>
+                        <h3 class="product-title">Easy Drift "Junior" 12V</h3>
+                        <div class="product-specs-list">
+                            <span>🔋 12V 7Ah Battery</span>
+                            <span>⚡ 8 mph Top Speed</span>
+                            <span>🕐 1 hr Range</span>
+                        </div>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(42 reviews)</span>
+                        </div>
+                        <div class="product-price-row">
+                            <div class="prices">
+                                <span class="current-price">$599.00</span>
+                            </div>
+                        </div>
+                        <div class="product-options">
+                            <label>Color:</label>
+                            <select class="color-select">
+                                <option value="orange">Sunset Pink</option>
+                                <option value="blue">Ocean Cyan</option>
+                                <option value="purple">Electric Yellow</option>
+                            </select>
+                        </div>
+                        <button class="btn btn-primary btn-full add-to-cart" data-product="junior-12v" data-price="599">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Parts & Accessories Section -->
+            <div class="shop-section-divider">
+                <h2>🔧 Parts & Accessories</h2>
+                <p>Upgrade your ride with premium components</p>
+            </div>
+
+            <div class="accessories-grid">
+                <article class="accessory-card" data-category="parts">
+                    <div class="accessory-image">
+                        <div class="accessory-placeholder">🔋</div>
+                    </div>
+                    <div class="accessory-info">
+                        <h4>36V 15Ah Battery Pack</h4>
+                        <p>Replacement battery for Street Series</p>
+                        <span class="accessory-price">$349.00</span>
+                        <button class="btn btn-small add-to-cart" data-product="battery-36v" data-price="349">Add to Cart</button>
+                    </div>
+                </article>
+
+                <article class="accessory-card" data-category="parts">
+                    <div class="accessory-image">
+                        <div class="accessory-placeholder">⚡</div>
+                    </div>
+                    <div class="accessory-info">
+                        <h4>Brushless Motor Kit</h4>
+                        <p>High-performance upgrade kit</p>
+                        <span class="accessory-price">$449.00</span>
+                        <button class="btn btn-small add-to-cart" data-product="motor-kit" data-price="449">Add to Cart</button>
+                    </div>
+                </article>
+
+                <article class="accessory-card" data-category="parts">
+                    <div class="accessory-image">
+                        <div class="accessory-placeholder">🛞</div>
+                    </div>
+                    <div class="accessory-info">
+                        <h4>Sealed Caster Set</h4>
+                        <p>Premium sealed bearings for smooth drift</p>
+                        <span class="accessory-price">$190.00</span>
+                        <button class="btn btn-small add-to-cart" data-product="casters" data-price="190">Add to Cart</button>
+                    </div>
+                </article>
+
+                <article class="accessory-card" data-category="parts">
+                    <div class="accessory-image">
+                        <div class="accessory-placeholder">🔌</div>
+                    </div>
+                    <div class="accessory-info">
+                        <h4>36V Smart Charger</h4>
+                        <p>Fast charging with auto-shutoff</p>
+                        <span class="accessory-price">$79.00</span>
+                        <button class="btn btn-small add-to-cart" data-product="charger-36v" data-price="79">Add to Cart</button>
+                    </div>
+                </article>
+
+                <article class="accessory-card" data-category="parts">
+                    <div class="accessory-image">
+                        <div class="accessory-placeholder">🎮</div>
+                    </div>
+                    <div class="accessory-info">
+                        <h4>VESC Controller</h4>
+                        <p>Bluetooth-enabled speed controller</p>
+                        <span class="accessory-price">$199.00</span>
+                        <button class="btn btn-small add-to-cart" data-product="vesc" data-price="199">Add to Cart</button>
+                    </div>
+                </article>
+
+                <article class="accessory-card" data-category="parts">
+                    <div class="accessory-image">
+                        <div class="accessory-placeholder">🪖</div>
+                    </div>
+                    <div class="accessory-info">
+                        <h4>Safety Helmet</h4>
+                        <p>DOT certified racing helmet</p>
+                        <span class="accessory-price">$129.00</span>
+                        <button class="btn btn-small add-to-cart" data-product="helmet" data-price="129">Add to Cart</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specs Comparison -->
+    <section class="comparison-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>📊 Compare Our Karts</h2>
+                <p>Find the perfect kart for your needs</p>
+            </div>
+            
+            <div class="comparison-table-wrapper">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Specification</th>
+                            <th>Junior 12V</th>
+                            <th>Rookie 24V</th>
+                            <th>Inferno 36V</th>
+                            <th>Thunder 48V</th>
+                            <th>Lightning 60V</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Top Speed</td>
+                            <td>8 mph</td>
+                            <td>15 mph</td>
+                            <td>25 mph</td>
+                            <td>30 mph</td>
+                            <td>35 mph</td>
+                        </tr>
+                        <tr>
+                            <td>Range</td>
+                            <td>1 hr</td>
+                            <td>1.5 hr</td>
+                            <td>2+ hr</td>
+                            <td>3+ hr</td>
+                            <td>4+ hr</td>
+                        </tr>
+                        <tr>
+                            <td>Battery</td>
+                            <td>12V 7Ah</td>
+                            <td>24V 10Ah</td>
+                            <td>36V 15Ah</td>
+                            <td>48V 20Ah</td>
+                            <td>60V 25Ah</td>
+                        </tr>
+                        <tr>
+                            <td>Motor</td>
+                            <td>Brushed</td>
+                            <td>Brushed</td>
+                            <td>Brushless</td>
+                            <td>Brushless Pro</td>
+                            <td>Brushless Pro+</td>
+                        </tr>
+                        <tr>
+                            <td>Weight Limit</td>
+                            <td>100 lbs</td>
+                            <td>150 lbs</td>
+                            <td>200 lbs</td>
+                            <td>220 lbs</td>
+                            <td>250 lbs</td>
+                        </tr>
+                        <tr>
+                            <td>VESC Controller</td>
+                            <td>❌</td>
+                            <td>❌</td>
+                            <td>✅</td>
+                            <td>✅</td>
+                            <td>✅</td>
+                        </tr>
+                        <tr>
+                            <td>Warranty</td>
+                            <td>3 months</td>
+                            <td>6 months</td>
+                            <td>6 months</td>
+                            <td>1 year</td>
+                            <td>1 year</td>
+                        </tr>
+                        <tr class="price-row">
+                            <td>Price</td>
+                            <td>$599</td>
+                            <td>$799</td>
+                            <td>$1,299</td>
+                            <td>$1,799</td>
+                            <td>$2,499</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>❓ Frequently Asked Questions</h2>
+            </div>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h4>Do I need to assemble the kart?</h4>
+                    <p>No! All our karts come fully assembled and ready to drift. Just charge the battery and you're good to go!</p>
+                </div>
+                <div class="faq-item">
+                    <h4>What's the warranty coverage?</h4>
+                    <p>All karts come with at least a 6-month powertrain warranty covering motor, VESC, and battery (excludes water damage). Consumable items like wheels are not covered.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Can I upgrade my kart later?</h4>
+                    <p>Absolutely! Our karts are designed for upgrades. You can easily swap batteries, motors, and controllers. We offer upgrade kits for most models.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>How long does shipping take?</h4>
+                    <p>Most orders ship within 2-3 business days. Delivery typically takes 5-7 business days depending on your location. Free shipping on orders over $1000!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-text">EASY</span>
+                        <span class="logo-accent">DRIFT</span>
+                    </a>
+                    <p>Custom electric drift karts built for thrill seekers.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="https://instagram.com/crazycartcy" target="_blank" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="#" aria-label="YouTube">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#fff"/></svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="news.html">News & Events</a></li>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Warranty</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2025 Easy Drift. All rights reserved.</p>
+                <div class="payment-methods">
+                    <span>💳</span>
+                    <span>🍎</span>
+                    <span>🅿️</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="cart-close" id="cartClose">×</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be added here dynamically -->
+        </div>
+        <div class="cart-empty" id="cartEmpty">
+            <p>Your cart is currently empty.</p>
+            <a href="shop.html" class="btn btn-primary">Start Shopping</a>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+            <div class="cart-total">
+                <span>Subtotal:</span>
+                <span id="cartTotal">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-full">Checkout</button>
+            <p class="cart-note">Shipping calculated at checkout</p>
+        </div>
+    </aside>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

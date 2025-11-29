@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News & Events - Easy Drift</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <p>🏁 FREE SHIPPING ON ALL KARTS OVER $1000! 🏁</p>
+    </div>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.jpg" alt="Easy Drift Logo" class="logo-img">
+                <div class="logo-text-group">
+                    <span class="logo-text">EASY</span>
+                    <span class="logo-accent">DRIFT</span>
+                </div>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="news.html" class="active">News & Events</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <span class="section-tag">STAY UPDATED</span>
+            <h1 class="page-title">News & Events</h1>
+            <p class="page-description">Latest updates, upcoming drift sessions, and community gatherings</p>
+        </div>
+    </section>
+
+    <!-- Events Filter -->
+    <section class="events-section">
+        <div class="container">
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-filter="all">All</button>
+                <button class="filter-tab" data-filter="events">Events</button>
+                <button class="filter-tab" data-filter="news">News</button>
+                <button class="filter-tab" data-filter="announcements">Announcements</button>
+            </div>
+
+            <!-- Upcoming Events -->
+            <div class="news-section-header">
+                <h2>🏁 Upcoming Events</h2>
+            </div>
+            
+            <div class="events-list">
+                <article class="event-card-large" data-category="events">
+                    <div class="event-card-image">
+                        <div class="event-placeholder championship">
+                            <span>🏆</span>
+                        </div>
+                        <div class="event-badge">FEATURED</div>
+                    </div>
+                    <div class="event-card-content">
+                        <div class="event-meta">
+                            <span class="event-category">Championship</span>
+                            <span class="event-date-tag">December 15, 2025</span>
+                        </div>
+                        <h3>Winter Drift Championship 2025</h3>
+                        <p>Our biggest event of the year! Compete against the best drifters in the region for prizes worth over $5,000. Categories for all skill levels.</p>
+                        <div class="event-details">
+                            <div class="event-detail">
+                                <span class="detail-icon">📍</span>
+                                <span>Downtown Racing Circuit</span>
+                            </div>
+                            <div class="event-detail">
+                                <span class="detail-icon">🕐</span>
+                                <span>10:00 AM - 6:00 PM</span>
+                            </div>
+                            <div class="event-detail">
+                                <span class="detail-icon">💵</span>
+                                <span>$25 Entry Fee</span>
+                            </div>
+                        </div>
+                        <div class="event-actions">
+                            <a href="#" class="btn btn-primary">Register Now</a>
+                            <a href="#" class="btn btn-secondary">Learn More</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="event-card-large" data-category="events">
+                    <div class="event-card-image">
+                        <div class="event-placeholder meetup">
+                            <span>🎄</span>
+                        </div>
+                    </div>
+                    <div class="event-card-content">
+                        <div class="event-meta">
+                            <span class="event-category">Meetup</span>
+                            <span class="event-date-tag">December 22, 2025</span>
+                        </div>
+                        <h3>Holiday Drift Meetup & Test Drive</h3>
+                        <p>Celebrate the holidays with us! Free hot cocoa, test drives of our latest models, and exclusive holiday discounts for attendees.</p>
+                        <div class="event-details">
+                            <div class="event-detail">
+                                <span class="detail-icon">📍</span>
+                                <span>Easy Drift Headquarters</span>
+                            </div>
+                            <div class="event-detail">
+                                <span class="detail-icon">🕐</span>
+                                <span>2:00 PM - 7:00 PM</span>
+                            </div>
+                            <div class="event-detail">
+                                <span class="detail-icon">💵</span>
+                                <span>FREE Entry</span>
+                            </div>
+                        </div>
+                        <div class="event-actions">
+                            <a href="#" class="btn btn-primary">RSVP Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="event-card-large" data-category="events">
+                    <div class="event-card-image">
+                        <div class="event-placeholder workshop">
+                            <span>🔧</span>
+                        </div>
+                    </div>
+                    <div class="event-card-content">
+                        <div class="event-meta">
+                            <span class="event-category">Workshop</span>
+                            <span class="event-date-tag">January 8, 2026</span>
+                        </div>
+                        <h3>DIY Kart Maintenance Workshop</h3>
+                        <p>Learn how to maintain and tune your kart from our expert technicians. Hands-on session covering battery care, motor tuning, and VESC configuration.</p>
+                        <div class="event-details">
+                            <div class="event-detail">
+                                <span class="detail-icon">📍</span>
+                                <span>Easy Drift Workshop</span>
+                            </div>
+                            <div class="event-detail">
+                                <span class="detail-icon">🕐</span>
+                                <span>11:00 AM - 3:00 PM</span>
+                            </div>
+                            <div class="event-detail">
+                                <span class="detail-icon">💵</span>
+                                <span>$50 (includes lunch)</span>
+                            </div>
+                        </div>
+                        <div class="event-actions">
+                            <a href="#" class="btn btn-primary">Book Spot</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Latest News -->
+            <div class="news-section-header">
+                <h2>📰 Latest News</h2>
+            </div>
+
+            <div class="news-grid">
+                <article class="news-card" data-category="news">
+                    <div class="news-image">
+                        <div class="news-placeholder">
+                            <span>⚡</span>
+                        </div>
+                    </div>
+                    <div class="news-content">
+                        <span class="news-date">November 28, 2025</span>
+                        <h3>Introducing the New Thunder 48V Pro Series</h3>
+                        <p>We're excited to announce our most powerful kart yet! The Thunder 48V Pro features a completely redesigned motor system capable of 30+ mph speeds.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <article class="news-card" data-category="news">
+                    <div class="news-image">
+                        <div class="news-placeholder orange">
+                            <span>🏆</span>
+                        </div>
+                    </div>
+                    <div class="news-content">
+                        <span class="news-date">November 20, 2025</span>
+                        <h3>Fall Championship Results Are In!</h3>
+                        <p>Congratulations to all participants! Check out the final standings and highlights from our biggest fall event. Special thanks to our sponsors.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <article class="news-card" data-category="news">
+                    <div class="news-image">
+                        <div class="news-placeholder green">
+                            <span>🌱</span>
+                        </div>
+                    </div>
+                    <div class="news-content">
+                        <span class="news-date">November 15, 2025</span>
+                        <h3>Going Green: Our Sustainability Initiative</h3>
+                        <p>We're committed to reducing our environmental impact. Learn about our new battery recycling program and eco-friendly packaging initiatives.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <article class="news-card" data-category="announcements">
+                    <div class="news-image">
+                        <div class="news-placeholder purple">
+                            <span>🎉</span>
+                        </div>
+                    </div>
+                    <div class="news-content">
+                        <span class="news-date">November 10, 2025</span>
+                        <h3>Black Friday Deals Coming Soon!</h3>
+                        <p>Mark your calendars! Our biggest sale of the year is coming. Exclusive discounts up to 40% off on select karts and accessories.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <article class="news-card" data-category="news">
+                    <div class="news-image">
+                        <div class="news-placeholder">
+                            <span>🤝</span>
+                        </div>
+                    </div>
+                    <div class="news-content">
+                        <span class="news-date">November 5, 2025</span>
+                        <h3>Partnership with SpeedTech Motors</h3>
+                        <p>We're thrilled to announce our new partnership with SpeedTech Motors, bringing you even better performance components at competitive prices.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <article class="news-card" data-category="announcements">
+                    <div class="news-image">
+                        <div class="news-placeholder orange">
+                            <span>📦</span>
+                        </div>
+                    </div>
+                    <div class="news-content">
+                        <span class="news-date">October 30, 2025</span>
+                        <h3>Extended Warranty Program Launch</h3>
+                        <p>Peace of mind just got better! Our new extended warranty program offers up to 2 years of coverage on all powertrain components.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Event Calendar -->
+            <div class="calendar-section">
+                <div class="calendar-header">
+                    <h2>📅 Event Calendar</h2>
+                    <p>Don't miss out on any of our drift events!</p>
+                </div>
+                
+                <div class="calendar-list">
+                    <div class="calendar-item">
+                        <div class="calendar-date">
+                            <span class="cal-day">15</span>
+                            <span class="cal-month">DEC</span>
+                        </div>
+                        <div class="calendar-info">
+                            <h4>Winter Drift Championship</h4>
+                            <p>Downtown Racing Circuit • 10:00 AM</p>
+                        </div>
+                        <a href="#" class="calendar-link">Register →</a>
+                    </div>
+                    
+                    <div class="calendar-item">
+                        <div class="calendar-date">
+                            <span class="cal-day">22</span>
+                            <span class="cal-month">DEC</span>
+                        </div>
+                        <div class="calendar-info">
+                            <h4>Holiday Drift Meetup</h4>
+                            <p>Easy Drift HQ • 2:00 PM</p>
+                        </div>
+                        <a href="#" class="calendar-link">RSVP →</a>
+                    </div>
+                    
+                    <div class="calendar-item">
+                        <div class="calendar-date">
+                            <span class="cal-day">08</span>
+                            <span class="cal-month">JAN</span>
+                        </div>
+                        <div class="calendar-info">
+                            <h4>DIY Maintenance Workshop</h4>
+                            <p>Easy Drift Workshop • 11:00 AM</p>
+                        </div>
+                        <a href="#" class="calendar-link">Book →</a>
+                    </div>
+                    
+                    <div class="calendar-item">
+                        <div class="calendar-date">
+                            <span class="cal-day">20</span>
+                            <span class="cal-month">JAN</span>
+                        </div>
+                        <div class="calendar-info">
+                            <h4>New Year Speed Challenge</h4>
+                            <p>Speedway Track • 1:00 PM</p>
+                        </div>
+                        <a href="#" class="calendar-link">Coming Soon</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Never Miss an Event</h2>
+                <p>Subscribe to get notified about upcoming events and exclusive news.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-text">EASY</span>
+                        <span class="logo-accent">DRIFT</span>
+                    </a>
+                    <p>Custom electric drift karts built for thrill seekers.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="https://instagram.com/crazycartcy" target="_blank" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="#" aria-label="YouTube">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#fff"/></svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="news.html">News & Events</a></li>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Warranty</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2025 Easy Drift. All rights reserved.</p>
+                <div class="payment-methods">
+                    <span>💳</span>
+                    <span>🍎</span>
+                    <span>🅿️</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="cart-close" id="cartClose">×</button>
+        </div>
+        <div class="cart-empty">
+            <p>Your cart is currently empty.</p>
+            <a href="shop.html" class="btn btn-primary">Start Shopping</a>
+        </div>
+    </aside>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

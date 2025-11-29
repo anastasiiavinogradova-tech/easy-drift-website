@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Easy Drift - Custom Go-Karts & Racing Events</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <p>🏁 FREE SHIPPING ON ALL KARTS OVER $1000! 🏁</p>
+    </div>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.jpg" alt="Easy Drift Logo" class="logo-img">
+                <div class="logo-text-group">
+                    <span class="logo-text">EASY</span>
+                    <span class="logo-accent">DRIFT</span>
+                </div>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="news.html">News & Events</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content container">
+            <div class="hero-text">
+                <span class="hero-badge">NEW 2025 COLLECTION</span>
+                <h1 class="hero-title">
+                    DRIFT INTO<br>
+                    <span class="text-gradient">THE ACTION</span>
+                </h1>
+                <p class="hero-description">
+                    Custom-built electric drift karts engineered for maximum thrills. 
+                    Join our racing community and experience the adrenaline.
+                </p>
+                <div class="hero-cta">
+                    <a href="shop.html" class="btn btn-primary">Shop Karts</a>
+                    <a href="news.html" class="btn btn-secondary">View Events</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">25+</span>
+                        <span class="stat-label">MPH Top Speed</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Happy Drifters</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Events Hosted</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="kart-showcase">
+                    <div class="kart-placeholder">
+                        <svg viewBox="0 0 200 120" fill="none">
+                            <rect x="20" y="60" width="160" height="30" rx="5" fill="#e91e8c"/>
+                            <rect x="40" y="45" width="80" height="20" rx="3" fill="#1a3a7c"/>
+                            <circle cx="50" cy="95" r="15" fill="#1a3a7c" stroke="#00c9e8" stroke-width="3"/>
+                            <circle cx="150" cy="95" r="15" fill="#1a3a7c" stroke="#00c9e8" stroke-width="3"/>
+                            <rect x="130" y="50" width="40" height="15" rx="2" fill="#f0e130"/>
+                        </svg>
+                        <span>Your Dream Kart Awaits</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll to explore</span>
+            <div class="scroll-indicator"></div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured" id="featured">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">BEST SELLERS</span>
+                <h2 class="section-title">Featured Karts</h2>
+                <p class="section-description">Hand-picked favorites from our collection</p>
+            </div>
+            
+            <div class="products-grid">
+                <article class="product-card">
+                    <div class="product-badge">POPULAR</div>
+                    <div class="product-image">
+                        <div class="placeholder-img red"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Easy Drift "Inferno" 36V</h3>
+                        <p class="product-specs">Brushless Motor • 25mph • 2hr Range</p>
+                        <div class="product-pricing">
+                            <span class="price-current">$1,299.00</span>
+                            <span class="price-original">$1,499.00</span>
+                        </div>
+                        <a href="shop.html" class="btn btn-small">View Details</a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-badge sale">SALE</div>
+                    <div class="product-image">
+                        <div class="placeholder-img blue"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Easy Drift "Thunder" 48V</h3>
+                        <p class="product-specs">Pro Motor • 30mph • 3hr Range</p>
+                        <div class="product-pricing">
+                            <span class="price-current">$1,799.00</span>
+                            <span class="price-original">$2,199.00</span>
+                        </div>
+                        <a href="shop.html" class="btn btn-small">View Details</a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-img green"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Easy Drift "Starter" 24V</h3>
+                        <p class="product-specs">Entry Level • 15mph • 1.5hr Range</p>
+                        <div class="product-pricing">
+                            <span class="price-current">$799.00</span>
+                        </div>
+                        <a href="shop.html" class="btn btn-small">View Details</a>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="section-cta">
+                <a href="shop.html" class="btn btn-outline">View All Karts →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">WHY CHOOSE US</span>
+                <h2 class="section-title">Built Different</h2>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                        </svg>
+                    </div>
+                    <h3>High Performance</h3>
+                    <p>Brushless motors and VESC controllers for ultimate speed and drift control</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <h3>Quality Built</h3>
+                    <p>Premium powdercoat finish and sealed components for durability</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                            <line x1="9" y1="9" x2="9.01" y2="9"/>
+                            <line x1="15" y1="9" x2="15.01" y2="9"/>
+                        </svg>
+                    </div>
+                    <h3>Community Events</h3>
+                    <p>Join our drift events and meet fellow kart enthusiasts</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/>
+                        </svg>
+                    </div>
+                    <h3>Warranty Included</h3>
+                    <p>6-month powertrain warranty on all our karts</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="section-tag">OUR STORY</span>
+                    <h2 class="section-title">Passion for Drifting</h2>
+                    <p>
+                        At Easy Drift, we're more than just a go-kart shop – we're a community of 
+                        adrenaline seekers who live for the thrill of drifting and racing.
+                    </p>
+                    <p>
+                        Every kart we build is crafted with precision, using premium components 
+                        and tested extensively to ensure maximum performance and safety.
+                    </p>
+                    <ul class="about-features">
+                        <li>✓ Hand-assembled by experts</li>
+                        <li>✓ Premium brushless motors</li>
+                        <li>✓ Bluetooth-enabled VESC tuning</li>
+                        <li>✓ Comprehensive support</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                </div>
+                <div class="about-image">
+                    <div class="about-img-placeholder">
+                        <span>🏎️</span>
+                        <p>Drifting Since 2020</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Events Preview -->
+    <section class="events-preview">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">JOIN THE FUN</span>
+                <h2 class="section-title">Upcoming Events</h2>
+            </div>
+            
+            <div class="events-grid">
+                <article class="event-card">
+                    <div class="event-date">
+                        <span class="day">15</span>
+                        <span class="month">DEC</span>
+                    </div>
+                    <div class="event-info">
+                        <h3>Winter Drift Championship</h3>
+                        <p class="event-location">📍 Downtown Circuit</p>
+                        <p class="event-desc">Show off your drifting skills in our biggest event of the year!</p>
+                        <a href="news.html" class="event-link">Learn More →</a>
+                    </div>
+                </article>
+                
+                <article class="event-card">
+                    <div class="event-date">
+                        <span class="day">22</span>
+                        <span class="month">DEC</span>
+                    </div>
+                    <div class="event-info">
+                        <h3>Holiday Drift Meetup</h3>
+                        <p class="event-location">📍 Easy Drift HQ</p>
+                        <p class="event-desc">Casual meet & greet with hot cocoa and test drives!</p>
+                        <a href="news.html" class="event-link">Learn More →</a>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="section-cta">
+                <a href="news.html" class="btn btn-outline">View All Events →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay in the Loop</h2>
+                <p>Get exclusive deals, event invites, and drift tips delivered to your inbox.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-tag">GET IN TOUCH</span>
+                    <h2 class="section-title">Contact Us</h2>
+                    <p>Have questions? Need help choosing the right kart? We're here to help!</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <strong>Email</strong>
+                                <a href="mailto:info@easydrift.com">info@easydrift.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <div>
+                                <strong>Phone</strong>
+                                <a href="tel:+1234567890">+1 (234) 567-890</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <strong>Location</strong>
+                                <span>Cyprus</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📸</span>
+                            <div>
+                                <strong>Instagram</strong>
+                                <a href="https://instagram.com/crazycartcy" target="_blank">@crazycartcy</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <select required>
+                            <option value="">Select a topic</option>
+                            <option value="sales">Sales Inquiry</option>
+                            <option value="support">Technical Support</option>
+                            <option value="events">Events</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-text">EASY</span>
+                        <span class="logo-accent">DRIFT</span>
+                    </a>
+                    <p>Custom electric drift karts built for thrill seekers.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="https://instagram.com/crazycartcy" target="_blank" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="#" aria-label="YouTube">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#fff"/></svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="news.html">News & Events</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Warranty</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2025 Easy Drift. All rights reserved.</p>
+                <div class="payment-methods">
+                    <span>💳</span>
+                    <span>🍎</span>
+                    <span>🅿️</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="cart-close" id="cartClose">×</button>
+        </div>
+        <div class="cart-empty">
+            <p>Your cart is currently empty.</p>
+            <a href="shop.html" class="btn btn-primary">Start Shopping</a>
+        </div>
+    </aside>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
